@@ -1,0 +1,232 @@
+[
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/general",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.12
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/share_stats",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.15
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/earning",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.76
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/ticker/stock_price",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.49
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/details",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.55
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/earning/report",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.62
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/earning/chart",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.68
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/financial/summary/charts",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.29
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/ticker/price_target_metrics",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.82
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/financial/details",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.54
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/web_premium_table/insider_trades",
+    "response_time_sec": 0.0,
+    "response_time_ms": 0.89
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/shorts_volume",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.5
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/overview/share_stats",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.72
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/fmp_esg_score",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.03
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/web_premium_table/security_ownership",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.08
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/overview/fmp_analyst_rating",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.3
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/fundamental",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.36
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/overview",
+    "response_time_sec": 0.0,
+    "response_time_ms": 3.05
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/ticker/fmp_key_metrics_quarter",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.93
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/ticker/price_comparison",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.41
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/company/web_premium_table/security_short_vol",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.25
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/highlights_top",
+    "response_time_sec": 0.0,
+    "response_time_ms": 0.74
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=UNIUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 0.95
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=UNIUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 0.9
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/news",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.42
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/ticker/price_ratio",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.31
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/exchanges",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.45
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/marketcap_chart",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.56
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=MATICUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.33
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=MATICUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.34
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=BTCUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.67
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=BTCUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.54
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=SOLUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.52
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=SOLUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.56
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=LINKUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.17
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=LINKUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.43
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=XRPUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 0.96
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=XRPUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.05
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=DOGEUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.29
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=DOGEUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.2
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=ETHUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.46
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=ETHUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.61
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=ADAUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 2.01
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=ADAUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.84
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/info?symbol=AVAXUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.27
+  },
+  {
+    "api": "https://marketsdata-prod-ff.traderverse.io/api/v1/crypto/about?symbol=AVAXUSD",
+    "response_time_sec": 0.0,
+    "response_time_ms": 1.27
+  }
+]

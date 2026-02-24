@@ -1,0 +1,500 @@
+2026-02-20 16:15:50,539 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:15:50,542 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:15:50,544 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:15:50,549 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 16:15:50,937 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:15:50,948 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:15:50,958 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:16:00,975 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-20 16:16:00,985 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:16:00,996 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:16:03,226 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:16:19,494 - ERROR - ❌ Error capturing logs: HTTPConnectionPool(host='localhost', port=63205): Max retries exceeded with url: /session/18fa5bb9c9f6f9ff69c6ce56cd827f09/se/log (Caused by NewConnectionError("HTTPConnection(host='localhost', port=63205): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 16:16:45,736 - ERROR - ❌ Error capturing network logs: HTTPConnectionPool(host='localhost', port=63205): Max retries exceeded with url: /session/18fa5bb9c9f6f9ff69c6ce56cd827f09/se/log (Caused by NewConnectionError("HTTPConnection(host='localhost', port=63205): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 16:17:27,892 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:17:27,896 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:17:27,898 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:17:27,907 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 16:17:50,450 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:17:50,456 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:17:50,459 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:18:00,475 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-20 16:18:00,483 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:18:00,488 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:21:37,603 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:21:37,621 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:21:37,628 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:21:37,638 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 16:22:13,185 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:22:13,194 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:22:13,346 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:22:23,382 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-20 16:22:23,386 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:22:23,396 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:22:25,698 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:22:41,972 - ERROR - ❌ Error capturing logs: HTTPConnectionPool(host='localhost', port=57047): Max retries exceeded with url: /session/3c7910a0be5387dc187341210f31aa5d/se/log (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57047): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 16:23:08,252 - ERROR - ❌ Error capturing network logs: HTTPConnectionPool(host='localhost', port=57047): Max retries exceeded with url: /session/3c7910a0be5387dc187341210f31aa5d/se/log (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57047): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 16:23:24,492 - ERROR - ❌ Error capturing logs: HTTPConnectionPool(host='localhost', port=57047): Max retries exceeded with url: /session/3c7910a0be5387dc187341210f31aa5d/se/log (Caused by NewConnectionError("HTTPConnection(host='localhost', port=57047): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-20 16:39:44,841 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:39:44,845 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:39:44,857 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:39:44,860 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 16:40:03,730 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:40:03,736 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:40:03,863 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:40:14,169 - INFO - ✅ API request/response and console logs saved to network_logs/unnamed_test_final_with_requests_and_console.json
+2026-02-20 16:40:14,173 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:40:14,179 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:49:46,962 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:49:46,967 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:49:46,974 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:49:46,977 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 16:50:08,692 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:50:08,695 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:50:08,969 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:50:18,987 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-20 16:50:18,990 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:50:18,998 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:57:03,148 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:57:03,162 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:57:03,178 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:57:03,196 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 16:57:32,640 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 16:57:32,644 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:57:32,649 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:57:42,670 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-20 16:57:42,674 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 16:57:42,680 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 16:59:46,745 - INFO - 🚀 Starting test: unnamed_test
+2026-02-20 16:59:46,753 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-20 16:59:46,761 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-20 16:59:46,764 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-20 17:00:16,340 - INFO - 🧪 Ending test: unnamed_test
+2026-02-20 17:00:16,342 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 17:00:16,346 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-20 17:00:26,359 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-20 17:00:26,363 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-20 17:00:26,367 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 10:48:15,183 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 10:48:15,188 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 10:48:15,195 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 10:48:15,201 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 10:48:33,985 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 10:48:33,988 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 10:48:34,124 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 10:48:44,131 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 10:48:44,133 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 10:48:44,137 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 10:53:53,757 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 10:53:53,767 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 10:53:53,776 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 10:53:53,784 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 10:58:34,571 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 10:58:34,583 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 10:58:34,587 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 10:58:44,608 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 10:58:44,611 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 10:58:44,613 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:07:54,907 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:07:54,910 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:07:54,916 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:07:54,919 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:08:26,873 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:08:26,878 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:08:26,882 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:08:36,919 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:08:36,923 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:08:36,926 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:12:11,760 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:12:11,771 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:12:11,777 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:12:11,798 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:12:16,365 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:12:16,371 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:12:16,528 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:12:26,547 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:12:26,553 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:12:26,560 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:12:29,092 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:12:45,396 - ERROR - ❌ Error capturing logs: HTTPConnectionPool(host='localhost', port=58907): Max retries exceeded with url: /session/f33c2034782b2e1f273e74d0f892f5ce/se/log (Caused by NewConnectionError("HTTPConnection(host='localhost', port=58907): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-02-23 11:13:19,459 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:13:19,473 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:13:19,481 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:13:19,485 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:15:27,457 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:15:27,486 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:15:27,494 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:15:27,516 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:15:51,869 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:15:51,876 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:15:51,983 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:16:06,185 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:16:06,189 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:16:06,193 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:16:06,200 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:16:37,555 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:16:37,559 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:16:37,565 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:16:37,571 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:17:08,603 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:17:10,267 - ERROR - ❌ Error capturing logs: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5af3e3
+	0x5af424
+	0x3a1ece
+	0x3df5a7
+	0x40ecd6
+	0x40a792
+	0x409da7
+	0x37526e
+	0x37580e
+	0x375ced
+	0x8046a4
+	0x7ff9a9
+	0x81c940
+	0x5c80f8
+	0x5cfe4d
+	0x374ec9
+	0x374510
+	0x95097f
+	0x77325d49
+	0x7782d81b
+	0x7782d7a1
+
+2026-02-23 11:18:41,765 - ERROR - ❌ Error capturing network logs: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5af3e3
+	0x5af424
+	0x3a1ece
+	0x3df5a7
+	0x40ecd6
+	0x40a792
+	0x409da7
+	0x37526e
+	0x37580e
+	0x375ced
+	0x8046a4
+	0x7ff9a9
+	0x81c940
+	0x5c80f8
+	0x5cfe4d
+	0x374ec9
+	0x374510
+	0x95097f
+	0x77325d49
+	0x7782d81b
+	0x7782d7a1
+
+2026-02-23 11:18:41,768 - ERROR - ❌ Error capturing logs: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5af3e3
+	0x5af424
+	0x3a1ece
+	0x3df5a7
+	0x40ecd6
+	0x40a792
+	0x409da7
+	0x37526e
+	0x37580e
+	0x375ced
+	0x8046a4
+	0x7ff9a9
+	0x81c940
+	0x5c80f8
+	0x5cfe4d
+	0x374ec9
+	0x374510
+	0x95097f
+	0x77325d49
+	0x7782d81b
+	0x7782d7a1
+
+2026-02-23 11:19:00,314 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:19:00,318 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:19:00,321 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:19:00,324 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:19:32,527 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:19:32,530 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:19:32,533 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:19:42,551 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:19:42,553 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:19:42,556 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:21:18,640 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:21:18,645 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:21:18,656 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:21:18,662 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:21:51,107 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:21:51,112 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:21:51,116 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:22:01,141 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:22:01,144 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:22:01,147 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:23:09,183 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:23:09,187 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:23:09,199 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:23:09,203 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:24:42,311 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:24:42,311 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:24:52,312 - ERROR - ❌ Error capturing network logs: 'sessionId'
+2026-02-23 11:24:52,313 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:25:06,621 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:25:06,638 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:25:06,669 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:25:06,676 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:27:39,563 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:27:39,583 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:27:39,592 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:27:49,614 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:27:49,617 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:27:49,620 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:32:41,749 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:32:41,761 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:32:41,767 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:32:41,776 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:35:20,084 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:35:20,093 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:35:20,096 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:35:30,124 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:35:30,128 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:35:30,134 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:37:08,592 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:37:08,596 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:37:08,609 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:37:08,615 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:44:46,154 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:44:46,155 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:44:56,156 - ERROR - ❌ Error capturing network logs: 'sessionId'
+2026-02-23 11:44:56,157 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:45:11,789 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:45:11,791 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:45:11,794 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:45:11,797 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:47:49,263 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:47:59,494 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:47:59,495 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:48:14,011 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:48:14,014 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:48:14,021 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:48:14,025 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:48:45,778 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:48:45,786 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:48:45,791 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:48:55,814 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:48:55,822 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:48:55,824 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:51:27,208 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:51:27,214 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:51:27,220 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:51:27,228 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:55:19,082 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:55:19,084 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:55:29,085 - ERROR - ❌ Error capturing network logs: 'sessionId'
+2026-02-23 11:55:29,085 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:55:40,760 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:55:40,765 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:55:40,769 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:55:40,771 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:56:40,153 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:56:40,154 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:56:50,155 - ERROR - ❌ Error capturing network logs: 'sessionId'
+2026-02-23 11:56:50,156 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-23 11:57:07,466 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 11:57:07,470 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 11:57:07,474 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 11:57:07,480 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 11:57:55,501 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 11:57:55,518 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:57:55,779 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 11:58:05,801 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 11:58:05,804 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 11:58:05,808 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 12:01:10,847 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 12:01:10,850 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 12:01:10,855 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 12:01:10,858 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 12:01:38,341 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 12:01:38,352 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 12:01:38,361 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 12:01:48,376 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 12:01:48,380 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 12:01:48,383 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 12:04:45,990 - INFO - 🚀 Starting test: unnamed_test
+2026-02-23 12:04:45,993 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-23 12:04:45,998 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-23 12:04:46,004 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-23 12:05:11,288 - INFO - 🧪 Ending test: unnamed_test
+2026-02-23 12:05:11,294 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 12:05:11,306 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-23 12:05:21,321 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-23 12:05:21,324 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-23 12:05:21,326 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:35:31,240 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:35:31,253 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:35:31,260 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:35:31,278 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:35:56,642 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:35:56,708 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:35:56,721 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:36:06,764 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:36:06,768 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:36:06,774 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:40:24,799 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:40:24,807 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:40:24,813 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:40:24,816 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:40:53,488 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:40:53,490 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:40:53,493 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:41:03,532 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:41:03,536 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:41:03,541 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:43:27,220 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:43:27,222 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:43:27,225 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:43:27,228 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:43:54,965 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:43:54,973 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:43:54,987 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:44:05,028 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:44:05,034 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:44:05,044 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:46:26,503 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:46:26,514 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:46:26,520 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:46:26,529 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:46:56,248 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:46:56,251 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:46:56,263 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:47:06,291 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:47:06,296 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:47:06,309 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:49:26,741 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:49:26,744 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:49:26,746 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:49:26,759 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:49:30,970 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:49:30,973 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:49:31,037 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:49:41,045 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:49:41,047 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:49:41,050 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:49:43,291 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:49:53,879 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:49:53,888 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:49:53,892 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:49:53,895 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:50:15,616 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:50:15,631 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:50:15,646 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:50:25,668 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:50:25,671 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:50:25,675 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:52:32,750 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:52:32,753 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:52:32,765 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:52:32,768 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:53:12,130 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:53:12,146 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:53:12,167 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:53:22,199 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:53:22,203 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:53:22,208 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:57:34,530 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:57:34,543 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:57:34,548 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:57:34,558 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:58:08,179 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:58:08,186 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:58:08,196 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:58:18,230 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 10:58:18,235 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:58:18,242 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 10:59:17,437 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 10:59:17,439 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 10:59:17,443 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 10:59:17,452 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 10:59:49,964 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 10:59:49,984 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 10:59:50,002 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:00:00,038 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:00:00,042 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:00:00,047 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:04:23,386 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:04:23,396 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:04:23,400 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:04:23,403 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:04:57,871 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:04:57,904 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:04:57,958 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:05:07,986 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:05:07,990 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:05:07,998 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:08:42,854 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:08:42,862 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:08:42,876 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:08:42,882 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:13:37,161 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:13:37,177 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:13:37,217 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:13:47,260 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:13:47,263 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:13:47,271 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:14:48,631 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:14:48,634 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:14:48,646 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:14:48,649 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:19:52,436 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:19:52,458 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:19:52,548 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:20:02,590 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:20:02,593 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:20:02,596 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:26:19,925 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:26:19,928 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:26:19,934 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:26:19,938 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:30:29,326 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:30:29,349 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:30:29,393 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:30:39,448 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:30:39,451 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:30:39,461 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:35:19,784 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:35:19,788 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:35:19,797 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:35:19,800 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:37:34,513 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:37:34,515 - ERROR - ❌ Error capturing logs: 'sessionId'
+2026-02-24 11:38:03,892 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:38:03,897 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:38:03,903 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:38:03,906 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:42:44,335 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:42:44,355 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:42:44,382 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:42:54,627 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:42:54,638 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:42:54,655 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:50:10,082 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:50:10,090 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:50:10,095 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:50:10,098 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:50:39,006 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:50:39,033 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:50:39,051 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:50:49,099 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:50:49,102 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:50:49,110 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:51:24,853 - INFO - 🚀 Starting test: unnamed_test
+2026-02-24 11:51:24,859 - INFO - ✅ Console logs saved: logs/unnamed_test_start_console_logs.txt
+2026-02-24 11:51:24,866 - INFO - ✅ Raw network logs saved: logs/unnamed_test_start_network_logs.json
+2026-02-24 11:51:24,868 - WARNING - ❌ No network logs captured for unnamed_test_start
+2026-02-24 11:56:05,750 - INFO - 🧪 Ending test: unnamed_test
+2026-02-24 11:56:05,775 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:56:05,814 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
+2026-02-24 11:56:15,859 - WARNING - ❌ No logs captured for unnamed_test_final
+2026-02-24 11:56:15,864 - INFO - ✅ Console logs saved: logs/unnamed_test_end_console_logs.txt
+2026-02-24 11:56:15,871 - INFO - ✅ Raw network logs saved: logs/unnamed_test_end_network_logs.json
